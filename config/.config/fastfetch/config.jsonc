@@ -1,0 +1,29 @@
+{
+ 
+ "logo": {
+   "type": "kitty",
+   "source": "~/kessoku-rice/config/.config/fastfetch/user.jpg",
+   "width":  35
+},
+
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+  "modules": [
+    { "type": "custom", "format": "─── ⋆⋅☆⋅⋆ ──"},
+    "title",
+    "separator",
+    "os",
+    "host",
+    "kernel",
+    "uptime",
+    "de",
+    "wm",
+    "theme",
+    "cpu",
+    "gpu",
+    "memory",
+    "swap",
+    "disk",
+   { "type": "custom", "format": "─── ⋆⋅☆⋅⋆ ──"}
+
+  ]
+}
