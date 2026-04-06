@@ -2,7 +2,7 @@
  
  "logo": {
    "type": "kitty",
-   "source": "~/kessoku-rice/config/.config/fastfetch/user.jpg",
+   "source": "/home/joao/kessoku-rice/config/.config/fastfetch/user.png",
    "width":  35
 },
 
